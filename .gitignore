@@ -1,0 +1,17 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & Dependencies
+node_modules/
+*.log
