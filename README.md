@@ -11,7 +11,7 @@
 
 *Bridging foundational computer science papers with modern production engineering.*
 
-[System Design](docs/01-system-design-patterns.md) • [Backend & APIs](docs/02-backend-api-engineering.md) • [Frontend Performance](docs/03-frontend-performance-architecture.md) • [DSA Patterns](docs/04-dsa-complexity-reference.md) • [DevOps & Git](docs/05-git-devops-workflows.md) • [Research Papers](references/research-papers-and-docs.md)
+[System Design](docs/01-system-design-patterns.md) • [Backend & APIs](docs/02-backend-api-engineering.md) • [Frontend Performance](docs/03-frontend-performance-architecture.md) • [DSA Patterns](docs/04-dsa-complexity-reference.md) • [Git & DevOps](docs/05-git-devops-workflows.md) • [Research Library](references/research-papers-and-docs.md)
 
 </div>
 
@@ -19,7 +19,7 @@
 
 ## Abstract
 
-Modern software engineering often suffers from a gap between academic computer science fundamentals and day-to-day production code. **Engineering Systems Handbook** is a curated, structured technical repository designed as a rapid-access engineering reference for developers, students, and system architects.
+Modern software engineering often suffers from a gap between academic computer science fundamentals and day-to-day production code. **Engineering Systems Handbook** is a curated, structured technical reference that synthesizes foundational theory with practical implementation patterns used in real-world systems.
 
 Every section synthesizes canonical research papers, RFC specifications, and battle-tested industry patterns into concise, actionable documentation and reusable templates.
 
@@ -65,7 +65,7 @@ engineering-systems-handbook/
 Clone the repository locally to search across notes or reuse the infrastructure templates:
 
 ```bash
-git clone https://github.com/<your-username>/engineering-systems-handbook.git
+git clone https://github.com/amanrahangdale0/engineering-systems-handbook.git
 cd engineering-systems-handbook
 ```
 
@@ -99,12 +99,12 @@ If you reference this handbook in academic notes, technical blogs, or study grou
 
 ```bibtex
 @misc{engineering_systems_handbook_2026,
-  author       = {Your Name},
+  author       = {Aman Jaiprakash Rahangdale},
   title        = {Engineering Systems Handbook: A Research-Backed Technical Reference},
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
-  howpublished = {\url{https://github.com/<your-username>/engineering-systems-handbook}}
+  howpublished = {\url{https://github.com/amanrahangdale0/engineering-systems-handbook}}
 }
 ```
 
