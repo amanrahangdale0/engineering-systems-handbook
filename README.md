@@ -15,6 +15,8 @@
 
 </div>
 
+> Start with the system-design guide for architecture decisions, or open the templates when you need an ADR or technical design document.
+
 ---
 
 ## Abstract
