@@ -2,7 +2,11 @@
 
 # Engineering Systems Handbook
 
+<img src="site-assets/brand.png" width="52" height="52" alt="">
+
 **A Research-Backed Technical Reference for Full-Stack Architecture, Distributed Systems, Algorithms, and Production DevOps.**
+
+[Live demo](https://engineering-systems-handbook.vercel.app) · [Portfolio entry](https://amanrahangdale.vercel.app/engineering-handbook/)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-00d4ff.svg?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
